@@ -1,6 +1,6 @@
 Welcome to the gdal2tiles wiki!
 
-# Improvments
+# Improvements
 
 ## Manage direct output to jpeg
 
